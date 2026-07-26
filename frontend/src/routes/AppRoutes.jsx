@@ -10,6 +10,8 @@ import { UserManagementPage } from '../pages/admin/UserManagementPage.jsx'
 import { ReportsPage } from '../pages/reports/ReportsPage.jsx'
 import { ContactsListPage } from '../pages/contacts/ContactsListPage.jsx'
 import { ContactDetailsPage } from '../pages/contacts/ContactDetailsPage.jsx'
+import { CompaniesListPage } from '../pages/companies/CompaniesListPage.jsx'
+import { CompanyDetailsPage } from '../pages/companies/CompanyDetailsPage.jsx'
 import { ProtectedRoute } from './ProtectedRoute.jsx'
 import { GuestRoute } from './GuestRoute.jsx'
 import { RoleProtectedRoute } from './RoleProtectedRoute.jsx'
@@ -30,6 +32,11 @@ function AppRoutes() {
               same pattern as the Dashboard. */}
           <Route path={ROUTE_PATHS.CONTACTS} element={<ContactsListPage />} />
           <Route path={ROUTE_PATHS.CONTACT_DETAILS} element={<ContactDetailsPage />} />
+
+          {/* Phase 6A: Companies Management UI — dummy data, no backend yet,
+              same "no roles restriction" reasoning as Contacts above. */}
+          <Route path={ROUTE_PATHS.COMPANIES} element={<CompaniesListPage />} />
+          <Route path={ROUTE_PATHS.COMPANY_DETAILS} element={<CompanyDetailsPage />} />
 
           {/* RBAC (Phase 3D): only reachable by an authenticated Admin —
               RoleProtectedRoute redirects anyone else back to HOME. */}

@@ -13,7 +13,8 @@ export const NAV_ITEMS = [
   { id: 'dashboard', label: 'Dashboard', icon: FiGrid, path: ROUTE_PATHS.HOME, isReady: true },
   // Phase 5A: Contacts Management UI (UI only — dummy data, no backend yet).
   { id: 'contacts', label: 'Contacts', icon: FiUsers, path: ROUTE_PATHS.CONTACTS, isReady: true },
-  { id: 'companies', label: 'Companies', icon: FiBriefcase, isReady: false },
+  // Phase 6A: Companies Management UI (UI only — dummy data, no backend yet).
+  { id: 'companies', label: 'Companies', icon: FiBriefcase, path: ROUTE_PATHS.COMPANIES, isReady: true },
   { id: 'deals', label: 'Deals', icon: FiTrendingUp, isReady: false },
   { id: 'tasks', label: 'Tasks', icon: FiCheckSquare, isReady: false },
   // Phase 4C: Dashboard Analytics & Charts — Admin + Sales Manager only.

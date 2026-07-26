@@ -15,4 +15,6 @@ export const ROUTE_PATHS = {
   REPORTS: '/reports',
   CONTACTS: '/contacts',
   CONTACT_DETAILS: '/contacts/:id',
+  COMPANIES: '/companies',
+  COMPANY_DETAILS: '/companies/:id',
 }
