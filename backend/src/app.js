@@ -4,6 +4,9 @@ import helmet from 'helmet'
 import morgan from 'morgan'
 import rateLimit from 'express-rate-limit'
 import { env } from './config/env.js'
+import { notFound } from './middlewares/notFound.middleware.js'
+import { errorHandler } from './middlewares/error.middleware.js'
+import v1Routes from './routes/v1/index.js'
 
 const app = express()
 
@@ -42,5 +45,13 @@ app.get('/api/health', (req, res) => {
     message: 'CRM backend is running',
   })
 })
+
+// All versioned API resources (auth, and later contacts/deals/...) live here.
+app.use('/api/v1', v1Routes)
+
+// These two MUST stay last: notFound catches unmatched routes, and
+// errorHandler catches everything thrown/forwarded via next(err) above it.
+app.use(notFound)
+app.use(errorHandler)
 
 export default app
